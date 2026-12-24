@@ -36,9 +36,9 @@
 
   // Penampang virus
   $('parts').innerHTML = [
-    ['Protein paku (S)', 'Kunci yang menempel pada reseptor DPP4 di sel saluran napas.'],
-    ['Selubung', 'Lapisan lemak yang rusak oleh sabun. Itulah alasan cuci tangan efektif.'],
-    ['RNA', 'Sekitar 30.000 huruf genetik berisi petunjuk untuk memperbanyak virus.'],
+    ['Spike protein (S)', 'The key that attaches to the DPP4 receptor on airway cells.'],
+    ['Envelope', 'A fatty layer that soap breaks apart. That is why handwashing works.'],
+    ['RNA', 'About 30,000 genetic letters with the instructions for making more virus.'],
   ].map(([t, d]) => `<dt>${t}</dt><dd>${d}</dd>`).join('');
 
   const spikes = Array.from({ length: 16 }, (_, i) =>
@@ -51,8 +51,8 @@
     <circle cx="260" cy="270" r="152" fill="#5c0308"/>
     <circle cx="260" cy="270" r="138" fill="#1c0204"/>
     <path d="${rna}" fill="none" stroke="#a9cdf8" stroke-width="7" stroke-linejoin="round"/>
-    <g fill="#fff" text-anchor="middle"><text x="260" y="24">Protein paku (S)</text>
-    <text x="260" y="200">RNA</text><text x="260" y="372">Selubung</text></g>
+    <g fill="#fff" text-anchor="middle"><text x="260" y="24">Spike protein (S)</text>
+    <text x="260" y="200">RNA</text><text x="260" y="372">Envelope</text></g>
     <path d="M260 380v36" stroke="#fff" stroke-width="2"/>`;
 
   // Simulator satu qubit: keadaan disimpan sebagai vektor Bloch [x, y, z]
@@ -62,9 +62,9 @@
     z: ([x, y, z]) => [-x, -y, z],
   };
   let q = [0, 0, 1];
-  const text = () => q[2] === 1 ? 'Qubit pasti bernilai 0.'
-    : q[2] === -1 ? 'Qubit pasti bernilai 1.'
-    : `Superposisi, fase ${q[0] > 0 ? 'positif' : 'negatif'}: peluang 0 dan 1 sama, 50%.`;
+  const text = () => q[2] === 1 ? 'The qubit is definitely 0.'
+    : q[2] === -1 ? 'The qubit is definitely 1.'
+    : `Superposition, ${q[0] > 0 ? 'positive' : 'negative'} phase: 0 and 1 are equally likely, 50% each.`;
   const clearBars = () => [0, 1].forEach(i => { $('b' + i).style.width = 0; $('n' + i).textContent = '–'; });
   const draw = () => {
     const x = 130 + q[0] * 84, y = 130 - q[2] * 84;

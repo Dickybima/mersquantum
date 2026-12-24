@@ -7,7 +7,7 @@ Website edukasi statis tentang virus MERS-CoV dan komputasi kuantum. Tanpa prose
 - `js/main.js`: orbit logo, diagram virus, simulator qubit
 - `assets/`: logo dan favicon
 
-Angka kasus ditulis langsung di bagian `#situasi` pada `index.html` (data per 20 Desember 2026) dan perlu diperbarui manual.
+Angka kasus ditulis langsung di bagian `#situation` pada `index.html` (data per 20 Desember 2026) dan perlu diperbarui manual.
 
 ## Token MERSQ (rancangan)
 
