@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>MERS</title>
+<meta name="claude:search" content="Website edukasi berbahasa Indonesia tentang virus MERS-CoV dan komputasi kuantum. Berisi angka kasus, struktur virus, penularan, gejala, pencegahan, dan simulator satu qubit yang bisa dicoba. Tampilan hitam dan merah dengan logo virus MERS-CoV serta orbit kuantum.">
+<meta name="description" content="Kenali virus MERS-CoV dan bagaimana komputasi kuantum dapat membantu ilmuwan memahaminya.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="band">
+  <a class="brand" href="#beranda"><img src="assets/favicon.png" alt="" width="40" height="37">MERS</a>
+  <nav class="scroll" aria-label="Navigasi utama">
+    <a href="#situasi">Situasi</a><a href="#virus">Virus</a><a href="#penularan">Penularan</a><a href="#pencegahan">Pencegahan</a><a href="#kuantum">Kuantum</a>
+  </nav>
+</header>
+
+<main>
+<section class="band hero" id="beranda">
+  <div>
+    <h1>MERS: mengenal virus lewat lensa kuantum</h1>
+    <p>MERS-CoV adalah virus corona yang berpindah dari unta ke manusia dan dapat menyebabkan penyakit pernapasan berat. Pelajari cara kerjanya, cara mencegahnya, dan peran yang mungkin dimainkan komputer kuantum dalam penelitiannya.</p>
+    <p class="acts"><a class="btn" href="#virus">Kenali virusnya</a><a class="btn alt" href="#kuantum">Coba lab qubit</a></p>
+  </div>
+  <div class="logo">
+    <img src="assets/logo-mers.webp" width="1312" height="1199" alt="Logo MERS-CoV: partikel virus merah dengan tulisan MERS-CoV biru muda">
+    <svg id="orbit" viewBox="0 0 600 548" aria-hidden="true"></svg>
+  </div>
+</section>
+
+<section class="band red" id="situasi">
+  <h2>Jarang terjadi, tetapi mematikan</h2>
+  <div class="figs">
+    <p><b>2.649</b>kasus terkonfirmasi laboratorium sejak 2012</p>
+    <p><b>967</b>kematian yang dilaporkan ke WHO</p>
+    <p><b>±37%</b>kasus terkonfirmasi berakhir dengan kematian</p>
+  </div>
+  <p class="note">Data global WHO per 20 Desember 2026. Tingkat kematian sebenarnya mungkin lebih rendah, karena kasus ringan sering tidak terdeteksi.</p>
+  <div class="news">
+    <h3>Kabar terbaru, Desember 2026</h3>
+    <p>Tiongkok melaporkan tiga kasus MERS, termasuk satu kematian, di Urumqi, Xinjiang. Ini kasus pertama di negara itu sejak 2015. Pada penilaian risiko global terakhirnya (Januari 2026), WHO menilai risiko MERS-CoV <strong>sedang</strong>. <a href="https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638">Baca laporan WHO</a></p>
+  </div>
+</section>
+
+<section class="band two" id="virus">
+  <div>
+    <h2>Bola kecil dengan mahkota protein</h2>
+    <p>MERS-CoV pertama kali dikenali di Arab Saudi pada 2012. Virus ini sekerabat dengan penyebab SARS dan COVID-19, tetapi memakai pintu masuk sel yang berbeda, yaitu reseptor DPP4.</p>
+    <dl id="parts"></dl>
+  </div>
+  <svg id="virion" viewBox="0 0 520 520" role="img" aria-label="Penampang virus MERS-CoV: protein paku di permukaan, selubung, dan RNA di bagian dalam"></svg>
+</section>
+
+<section class="band deep" id="penularan">
+  <h2>Dari unta ke manusia</h2>
+  <ol class="chain">
+    <li><h3>Kelelawar</h3><p>Diduga menjadi asal-usul virus di masa lampau.</p></li>
+    <li><h3>Unta dromedari</h3><p>Inang utama saat ini. Unta sering tampak sehat walau membawa virus.</p></li>
+    <li><h3>Manusia</h3><p>Tertular lewat kontak langsung atau tidak langsung dengan unta yang terinfeksi.</p></li>
+    <li><h3>Orang di sekitarnya</h3><p>Penularan terjadi terutama lewat kontak erat, paling sering di fasilitas kesehatan.</p></li>
+  </ol>
+</section>
+
+<section class="band" id="pencegahan">
+  <h2>Kenali gejalanya, lindungi diri</h2>
+  <div class="cols">
+    <div><h3>Gejala</h3><ul>
+      <li>Demam, batuk, dan sesak napas</li>
+      <li>Kadang disertai diare atau gangguan pencernaan lain</li>
+      <li>Dapat berkembang menjadi pneumonia dan gagal napas</li>
+      <li>Biasanya muncul 2–14 hari setelah terpapar</li></ul></div>
+    <div><h3>Pencegahan</h3><ul>
+      <li>Cuci tangan sebelum dan sesudah menyentuh hewan</li>
+      <li>Hindari kontak dengan unta, terutama yang sakit</li>
+      <li>Jangan minum susu unta mentah atau makan daging yang kurang matang</li>
+      <li>Pakai masker dan jaga jarak dari orang yang sakit</li></ul></div>
+    <div><h3>Lebih berisiko</h3><ul>
+      <li>Lansia</li>
+      <li>Penderita diabetes, penyakit ginjal, atau penyakit paru kronis</li>
+      <li>Orang dengan daya tahan tubuh lemah</li>
+      <li>Tenaga kesehatan dan pekerja yang menangani unta</li></ul></div>
+  </div>
+  <p class="help"><strong>Demam atau sesak napas dalam 14 hari setelah pulang dari Timur Tengah?</strong> Segera periksa ke fasilitas kesehatan dan ceritakan riwayat perjalanan Anda. Untuk keadaan darurat medis di Indonesia, hubungi 119. Belum ada vaksin atau obat khusus MERS yang berlisensi, sehingga perawatan berfokus pada gejala.</p>
+</section>
+
+<section class="band deep" id="kuantum">
+  <div class="two">
+    <div>
+      <h2>Mengapa kuantum?</h2>
+      <p>Molekul penyusun virus tunduk pada hukum mekanika kuantum. Komputer biasa harus menyederhanakannya, sedangkan komputer kuantum memakai qubit yang mengikuti hukum yang sama.</p>
+      <p>Bit biasa bernilai 0 atau 1. Qubit bisa berada dalam superposisi keduanya, lalu menjadi salah satu saat diukur. Cobalah sendiri: tekan H, lalu ukur.</p>
+    </div>
+    <div class="lab">
+      <svg id="bloch" viewBox="0 0 260 260" role="img" aria-label="Arah keadaan qubit pada bola Bloch"></svg>
+      <div>
+        <h3>Lab satu qubit</h3>
+        <p id="state" aria-live="polite"></p>
+        <div class="gates">
+          <button id="gate-h" title="Gerbang Hadamard">H</button><button id="gate-x" title="Gerbang X, membalik 0 dan 1">X</button><button id="gate-z" title="Gerbang Z, membalik fase">Z</button><button id="reset">Reset</button>
+        </div>
+        <button id="measure" class="btn">Ukur 100 kali</button>
+        <div class="bar"><span>0</span><i><u id="b0"></u></i><output id="n0">–</output></div>
+        <div class="bar"><span>1</span><i><u id="b1"></u></i><output id="n1">–</output></div>
+      </div>
+    </div>
+  </div>
+  <div class="cols uses">
+    <div><h3>Simulasi molekul</h3><p>Memperkirakan energi ikatan antara calon obat dan protein virus dengan lebih teliti.</p></div>
+    <div><h3>Sensor kuantum</h3><p>Memakai cacat kecil pada berlian untuk mendeteksi sinyal biologis yang sangat lemah, yang berpotensi mempercepat diagnosis.</p></div>
+    <div><h3>Optimasi</h3><p>Mencari pilihan terbaik dari kemungkinan yang sangat banyak, misalnya saat menyaring calon molekul.</p></div>
+  </div>
+  <p class="note">Semua ini masih tahap riset. Belum ada obat atau vaksin MERS yang lahir dari komputer kuantum, dan simulator di atas hanya ilustrasi yang berjalan di browser Anda.</p>
+</section>
+</main>
+
+<footer class="band">
+  <div><strong>MERS</strong><p>Website edukasi, bukan pengganti nasihat dokter.</p></div>
+  <div><strong>Sumber</strong><p><a href="https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638">WHO, laporan wabah Desember 2026</a><br><a href="https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov)">WHO, lembar fakta MERS-CoV</a><br><a href="https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who">Al Jazeera, 21 Desember 2026</a></p></div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
